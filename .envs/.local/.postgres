@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=reddit
+POSTGRES_USER=QFXlzAgbUMCrLzbaUJXbCDoevxrldBnH
+POSTGRES_PASSWORD=O8kmGCknfzQzm1AdDGKnirdqf01xAsEzbmGZcXG0W5O5UghxjjdHkUD6vUiAHw44

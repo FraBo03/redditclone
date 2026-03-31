@@ -1,0 +1,14 @@
+# General
+# ------------------------------------------------------------------------------
+USE_DOCKER=yes
+IPYTHONDIR=/app/.ipython
+# Redis
+# ------------------------------------------------------------------------------
+REDIS_URL=redis://redis:6379/0
+
+# Celery
+# ------------------------------------------------------------------------------
+
+# Flower
+CELERY_FLOWER_USER=KszlQueSrvbhuwASSPlzLkPmqsRDOLFL
+CELERY_FLOWER_PASSWORD=FLnwdoI06C2KQSQU4flyFF70qLmS6jVWNj1F0Yl222LArlwMxWnvd2RZVkzaQOuM
